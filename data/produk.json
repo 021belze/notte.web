@@ -1,0 +1,10 @@
+[
+  { "nama": "Pouch segitiga", "slug": "pouch-segitiga", "harga": 75000, "foto": "/img/pouch-segitiga.webp" },
+  { "nama": "Pouch karakter", "slug": "pouch-karakter", "harga": 55000, "foto": "/img/pouch-karakter.webp" },
+  { "nama": "Sleeve laptop puffy", "slug": "sleeve-laptop", "harga": 135000, "mulai": true, "foto": "/img/sleeve-laptop.webp" },
+  { "nama": "Tas belanja lipat", "slug": "tas-belanja", "harga": 95000, "foto": "/img/tas-belanja.webp" },
+  { "nama": "Piyama", "slug": "piyama", "harga": 250000, "mulai": true, "foto": "/img/piyama.webp" },
+  { "nama": "Sandal full print", "slug": "sandal", "harga": 65000, "foto": "/img/sandal.webp" },
+  { "nama": "Bucket hat bolak-balik", "slug": "bucket-hat", "harga": 135000, "foto": "/img/bucket-hat.webp" },
+  { "nama": "Scrunchie", "slug": "scrunchie", "harga": 25000, "foto": "/img/scrunchie.webp" }
+]
