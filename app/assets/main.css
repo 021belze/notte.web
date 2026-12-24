@@ -17,13 +17,13 @@ h2 { font-size: clamp(40px, 9vw, 80px); line-height: 1; margin: 0 0 32px; text-w
 .tombol-susu { background: var(--susu); color: var(--cokelat); }
 .tombol-raspberry { background: var(--raspberry); color: #fff; }
 .tombol-garis { border-color: currentColor; }
-.konsep { margin: 0; background: var(--cokelat); color: var(--susu); text-align: center; font-size: 13px; padding: 4px 12px; }
 .renda { height: 22px; background-size: 44px 44px; background-repeat: repeat-x; position: relative; z-index: 1; margin-bottom: -22px; }
 .renda-raspberry { background-image: radial-gradient(circle at 22px 0, var(--raspberry) 21px, transparent 22px); }
 .renda-lilac { background-image: radial-gradient(circle at 22px 0, var(--lilac) 21px, transparent 22px); }
 :focus-visible { outline: 3px solid var(--cokelat); outline-offset: 3px; }
 .hero :focus-visible, .kaki :focus-visible { outline-color: var(--susu); }
-section[id], footer[id] { scroll-margin-top: 16px; }
+section[id], footer[id] { scroll-margin-top: 112px; }
+@media (min-width: 1024px) { section[id], footer[id] { scroll-margin-top: 44px; } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }

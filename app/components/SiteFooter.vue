@@ -15,6 +15,7 @@ const kanal = [
       <div>
         <h2>Temui Notte di sini</h2>
         <p>Merchandise K-pop multifandom dari Jakarta, sejak 2017. Semua produk tersedia dengan harga grosir untuk reseller.</p>
+        <p v-if="DEMO"><small>Ini usulan desain, bukan situs resmi. Nama, foto, dan maskot adalah milik Notte.</small></p>
         <ul>
           <li v-for="[nama, href] in kanal" :key="nama"><a class="tombol tombol-susu" :href="href" target="_blank" rel="noopener">{{ nama }}</a></li>
         </ul>

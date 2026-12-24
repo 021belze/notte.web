@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import produk from '~~/data/produk.json'
+
+const base = useRuntimeConfig().app.baseURL
 </script>
 
 <template>
@@ -8,7 +10,7 @@ import produk from '~~/data/produk.json'
       <h2>Pilih barang gemesmu</h2>
       <ul>
         <li v-for="p in produk" :key="p.slug">
-          <div class="foto"><img :src="p.foto" :alt="p.nama" width="500" height="500" loading="lazy"></div>
+          <div class="foto"><img :src="base + p.foto.slice(1)" :alt="p.nama" width="500" height="500" loading="lazy"></div>
           <h3>{{ p.nama }}</h3>
           <p>{{ p.mulai ? 'mulai ' : '' }}{{ rupiah(p.harga) }}</p>
           <div class="aksi">
@@ -29,7 +31,7 @@ ul { list-style: none; padding: 0; margin: 0 0 32px; display: grid; grid-templat
 li { display: flex; flex-direction: column; }
 .foto { background: #fff; padding: 8px; border-radius: 24px; box-shadow: 0 6px 0 rgb(74 46 42 / .18); rotate: -1.5deg; transition: translate .2s, rotate .2s; }
 li:nth-child(even) .foto { rotate: 1.5deg; }
-li:hover .foto { translate: 0 -4px; rotate: 0deg; }
+@media (hover: hover) { li:hover .foto { translate: 0 -4px; rotate: 0deg; } }
 .foto img { display: block; width: 100%; height: auto; border-radius: 16px; }
 h3 { font-size: 20px; line-height: 1.15; margin: 14px 0 2px; }
 p { margin: 0 0 12px; font-weight: 800; }

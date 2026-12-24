@@ -70,7 +70,7 @@ Logo tetap memakai file asli Notte.
 
 - Saat halaman dibuka, stiker produk masuk dan "menempel" satu kali.
 - Teks berjalan di satu tempat saja.
-- Kartu produk terangkat sedikit saat disentuh.
+- Di desktop, kartu produk terangkat sedikit saat kursor di atasnya. Di HP tidak ada efek hover.
 - Semua gerak mati kalau pengguna memilih kurangi gerakan.
 
 ### Dihindari

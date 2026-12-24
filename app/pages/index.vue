@@ -1,5 +1,5 @@
 <template>
-  <p class="konsep">Konsep demo, bukan situs resmi Notte</p>
+  <SiteNav />
   <SiteHero />
   <main>
     <PoEvent />
